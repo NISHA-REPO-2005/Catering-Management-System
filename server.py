@@ -12,8 +12,8 @@ import estimator
 import menu
 import setup_db
 
-HOST = "0.0.0.0"
-PORT = int(os.environ.get("PORT", 8000))
+HOST = "localhost"
+PORT = 8000
 
 
 # Reads an HTML template file and replaces {{key}} placeholders safely.
