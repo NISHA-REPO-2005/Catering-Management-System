@@ -1,0 +1,26 @@
+<h1>Customer Feedback & Ratings</h1>
+
+<div class="stat-card" style="max-width: 320px; margin-bottom: 22px;">
+    <div class="stat-label">Average Customer Rating</div>
+    <div class="stat-value">{{avg_rating}} / 5.0</div>
+</div>
+
+<div class="card">
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Customer</th>
+                    <th>Event & Date</th>
+                    <th>Rating</th>
+                    <th>Comment</th>
+                    <th>Submitted On</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{feedback_rows}}
+            </tbody>
+        </table>
+    </div>
+</div>

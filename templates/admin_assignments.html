@@ -1,0 +1,92 @@
+<h1>Staff & Inventory Assignments</h1>
+
+<div class="grid-2">
+    <div class="card">
+        <h2>Assign Staff to Confirmed Booking</h2>
+        <form method="POST" action="/admin/assignments">
+            <input type="hidden" name="action" value="assign_staff">
+            <div class="form-group">
+                <label for="staff_booking_id">Confirmed Booking *</label>
+                <select id="staff_booking_id" name="booking_id">
+                    {{booking_options}}
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="staff_id">Staff Member *</label>
+                <select id="staff_id" name="staff_id">
+                    {{staff_options}}
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="duty_note">Duty Note</label>
+                <input type="text" id="duty_note" name="duty_note" placeholder="e.g. Main buffet counter supervision">
+            </div>
+            <button type="submit" class="btn">Assign Staff</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Allocate Equipment to Confirmed Booking</h2>
+        <form method="POST" action="/admin/assignments">
+            <input type="hidden" name="action" value="assign_inventory">
+            <div class="form-group">
+                <label for="inv_booking_id">Confirmed Booking *</label>
+                <select id="inv_booking_id" name="booking_id">
+                    {{booking_options}}
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="inventory_id">Equipment / Inventory Item *</label>
+                <select id="inventory_id" name="inventory_id">
+                    {{inventory_options}}
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="quantity">Quantity *</label>
+                <input type="text" id="quantity" name="quantity" placeholder="e.g. 10">
+            </div>
+            <button type="submit" class="btn btn-navy">Allocate Equipment</button>
+        </form>
+    </div>
+</div>
+
+<div class="grid-2">
+    <div class="card">
+        <h2>Current Staff Allocations</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking</th>
+                        <th>Date</th>
+                        <th>Staff</th>
+                        <th>Role</th>
+                        <th>Duty Note</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{staff_alloc_rows}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Current Equipment Allocations</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking</th>
+                        <th>Date</th>
+                        <th>Equipment</th>
+                        <th>Allocated Qty</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{inv_alloc_rows}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

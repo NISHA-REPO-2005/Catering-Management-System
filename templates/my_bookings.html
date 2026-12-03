@@ -1,0 +1,25 @@
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
+    <h1>My Bookings</h1>
+    <a href="/book" class="btn">+ Book New Event</a>
+</div>
+
+<div class="card">
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Event & Date</th>
+                    <th>Package</th>
+                    <th>Guests</th>
+                    <th>Grand Total</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{booking_rows}}
+            </tbody>
+        </table>
+    </div>
+</div>

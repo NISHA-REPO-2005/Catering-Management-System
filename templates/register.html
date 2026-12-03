@@ -1,0 +1,28 @@
+<div class="card" style="max-width: 640px; margin: 0 auto;">
+    <h1>Customer Registration</h1>
+    <p style="margin-bottom: 16px;">Create your customer account to browse packages, estimate costs, and book events.</p>
+    <form method="POST" action="/register">
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" value="{{name}}" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" value="{{email}}" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone Number (10 digits) *</label>
+            <input type="text" id="phone" name="phone" value="{{phone}}" required>
+        </div>
+        <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" value="{{address}}">
+        </div>
+        <div class="form-group">
+            <label for="password">Password (minimum 6 characters) *</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit" class="btn">Register Account</button>
+        <a href="/login" class="btn btn-navy">Back to Login</a>
+    </form>
+</div>

@@ -1,0 +1,61 @@
+<h1>Package & Menu Management</h1>
+
+<div class="card">
+    <h2>{{form_heading}}</h2>
+    <form method="POST" action="/admin/packages">
+        <input type="hidden" name="action" value="{{form_action}}">
+        <input type="hidden" name="pkg_id" value="{{edit_id}}">
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="name">Package Name *</label>
+                <input type="text" id="name" name="name" value="{{edit_name}}" placeholder="e.g. Royal Vegetarian Feast">
+            </div>
+            <div class="form-group">
+                <label for="category">Category *</label>
+                <select id="category" name="category">
+                    {{category_options}}
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="price_per_plate">Price Per Plate (Rs.) *</label>
+                <input type="text" id="price_per_plate" name="price_per_plate" value="{{edit_price}}" placeholder="e.g. 650">
+            </div>
+            <div class="form-group">
+                <label for="is_available">Availability</label>
+                <select id="is_available" name="is_available">
+                    {{availability_options}}
+                </select>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="items">Included Dishes / Items *</label>
+            <textarea id="items" name="items" rows="2" placeholder="List starters, main courses, breads, desserts...">{{edit_items}}</textarea>
+        </div>
+        <div class="inline-actions">
+            <button type="submit" class="btn">{{submit_label}}</button>
+            {{cancel_edit_btn}}
+        </div>
+    </form>
+</div>
+
+<div class="card">
+    <h2>All Packages</h2>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Package Name</th>
+                    <th>Category</th>
+                    <th>Included Items</th>
+                    <th>Price / Plate</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{package_rows}}
+            </tbody>
+        </table>
+    </div>
+</div>

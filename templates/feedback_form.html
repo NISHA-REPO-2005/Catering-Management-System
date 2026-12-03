@@ -1,0 +1,23 @@
+<div class="card" style="max-width: 640px; margin: 0 auto;">
+    <h1>Submit Event Feedback</h1>
+    <p style="margin-bottom: 16px;">Share your experience for booking <strong>{{booking_code}}</strong> ({{event_type}} on {{event_date}}).</p>
+    <form method="POST" action="/feedback">
+        <input type="hidden" name="booking_id" value="{{booking_id}}">
+        <div class="form-group">
+            <label>Star Rating (1 to 5) *</label>
+            <div class="radio-group">
+                <label class="radio-item"><input type="radio" name="rating" value="1"> 1 Star</label>
+                <label class="radio-item"><input type="radio" name="rating" value="2"> 2 Stars</label>
+                <label class="radio-item"><input type="radio" name="rating" value="3"> 3 Stars</label>
+                <label class="radio-item"><input type="radio" name="rating" value="4"> 4 Stars</label>
+                <label class="radio-item"><input type="radio" name="rating" value="5"> 5 Stars</label>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="comment">Your Comments</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Tell us about food quality, service, and setup..."></textarea>
+        </div>
+        <button type="submit" class="btn">Submit Feedback</button>
+        <a href="/my-bookings" class="btn btn-navy">Cancel</a>
+    </form>
+</div>

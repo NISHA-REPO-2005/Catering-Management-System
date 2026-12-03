@@ -1,0 +1,45 @@
+<h1>Admin Dashboard</h1>
+
+<div class="grid-4">
+    <div class="stat-card">
+        <div class="stat-label">Total Bookings</div>
+        <div class="stat-value">{{total_bookings}}</div>
+    </div>
+    <div class="stat-card" style="border-top-color: #C9A227;">
+        <div class="stat-label">Pending Approvals</div>
+        <div class="stat-value" style="color: #C9A227;">{{pending_bookings}}</div>
+    </div>
+    <div class="stat-card" style="border-top-color: #2E8B57;">
+        <div class="stat-label">Confirmed Events</div>
+        <div class="stat-value" style="color: #2E8B57;">{{confirmed_bookings}}</div>
+    </div>
+    <div class="stat-card" style="border-top-color: #2F6DB5;">
+        <div class="stat-label">Completed Revenue</div>
+        <div class="stat-value" style="color: #2F6DB5;">Rs. {{total_revenue}}</div>
+    </div>
+</div>
+
+<div class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+        <h2 style="margin-bottom: 0;">Recent Bookings</h2>
+        <a href="/admin/bookings" class="btn btn-sm">Manage All Bookings</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Customer</th>
+                    <th>Event</th>
+                    <th>Date & Slot</th>
+                    <th>Guests</th>
+                    <th>Grand Total</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{recent_rows}}
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,76 @@
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
+    <h1>Booking Details: {{booking_code}}</h1>
+    <div class="inline-actions">
+        {{action_buttons}}
+        <a href="{{back_url}}" class="btn btn-navy">Back</a>
+    </div>
+</div>
+
+<div class="grid-2">
+    <div class="card">
+        <h2>Event & Package Summary</h2>
+        <p><strong>Status:</strong> {{status_badge}}</p>
+        <p><strong>Customer:</strong> {{customer_name}} ({{customer_phone}})</p>
+        <p><strong>Event Type:</strong> {{event_type}}</p>
+        <p><strong>Date & Slot:</strong> {{event_date}} ({{time_slot}})</p>
+        <p><strong>Venue:</strong> {{venue}}</p>
+        <p><strong>Guest Count:</strong> {{guest_count}}</p>
+        <p><strong>Package:</strong> {{package_name}} (Rs. {{price_per_plate}} / plate)</p>
+        <p><strong>Items Included:</strong> {{package_items}}</p>
+        <p><strong>Add-ons:</strong> {{addons_text}} (Rs. {{addons_cost}})</p>
+        <p><strong>Special Instructions:</strong> {{special_instructions}}</p>
+        <p><strong>Admin Remarks:</strong> {{admin_remarks}}</p>
+    </div>
+
+    <div class="card">
+        <h2>Cost Breakdown</h2>
+        <div class="estimate-box">
+            <div class="estimate-row"><span>Subtotal (Plates + Add-ons)</span><span>Rs. {{subtotal}}</span></div>
+            <div class="estimate-row"><span>Service Charge (10%)</span><span>Rs. {{service_charge}}</span></div>
+            <div class="estimate-row"><span>GST (5%)</span><span>Rs. {{gst}}</span></div>
+            <div class="estimate-total"><span>Grand Total</span><span>Rs. {{grand_total}}</span></div>
+        </div>
+
+        <h2 style="margin-top: 22px;">Customer Feedback</h2>
+        {{feedback_section}}
+    </div>
+</div>
+
+<div class="grid-2">
+    <div class="card">
+        <h2>Assigned Catering Staff</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Staff Name</th>
+                        <th>Role</th>
+                        <th>Phone</th>
+                        <th>Duty Note</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{staff_rows}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Allocated Equipment & Inventory</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Equipment Item</th>
+                        <th>Category</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{inventory_rows}}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

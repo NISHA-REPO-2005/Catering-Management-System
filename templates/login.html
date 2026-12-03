@@ -1,0 +1,28 @@
+<div class="grid-2">
+    <div class="card">
+        <h1>Sign In</h1>
+        <p style="margin-bottom: 16px;">Log in with your Customer or Admin account to continue.</p>
+        <form method="POST" action="/login">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" value="{{email}}" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <a href="/register" class="btn btn-navy">Create Customer Account</a>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Demo Login Credentials</h2>
+        <p style="margin-bottom: 12px;">Use these pre-seeded accounts for demonstration and viva testing:</p>
+        <div class="estimate-box">
+            <p><strong>Admin Account:</strong><br>Email: <code>admin@cms.com</code><br>Password: <code>Admin@123</code></p>
+            <hr style="margin: 12px 0; border: 0; border-top: 1px dashed #CCC;">
+            <p><strong>Customer Account:</strong><br>Email: <code>aarav@example.com</code><br>Password: <code>Customer@123</code></p>
+        </div>
+    </div>
+</div>
